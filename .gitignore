@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js builds
+.next/
+out/
+build/
+
+# Environment variables (KEEP THESE SECRET)
+.env
+.env.local
+.env.production
+
+# Logs and OS files
+*.log
+.DS_Store
